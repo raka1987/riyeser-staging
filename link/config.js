@@ -1,0 +1,1 @@
+window.RIYESER_TEAM={supabaseUrl:"https://rznqanujowtnuhmlazva.supabase.co",supabaseKey:"sb_publishable_rTboKEViPl6NvSWDePMYWg_JVt2ioaC"};
